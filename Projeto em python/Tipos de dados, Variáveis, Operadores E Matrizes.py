@@ -1,0 +1,5 @@
+print("pi = 3.14159265")
+print ("raio = 5")
+print ("altura = 10")
+print ("vol_cil = pi * raio**2 * altura")
+print ("O volume do cilindro é:", 3.14159265 * 5**2 * 10)
