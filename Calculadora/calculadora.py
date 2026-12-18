@@ -25,3 +25,4 @@ elif operação == "4":
     resultado = numero1 / numero2
     print("O resultado da divisão é:", {resultado})
 
+print ("Obrigado por usar a calculadora!")
