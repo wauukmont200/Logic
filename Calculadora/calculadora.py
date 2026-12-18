@@ -24,3 +24,5 @@ elif operação == "3":
 elif operação == "4":
     resultado = numero1 / numero2
     print("O resultado da divisão é:", {resultado})
+
+    print("O resultado é de")
