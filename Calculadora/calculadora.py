@@ -25,4 +25,8 @@ elif operação == "4":
     resultado = numero1 / numero2
     print("O resultado da divisão é:", {resultado})
 
+<<<<<<< HEAD
 print ("Obrigado por usar a calculadora!")
+=======
+    print("Hello, World")
+>>>>>>> 0dfa9b5 (atualizar todas as pastas)
